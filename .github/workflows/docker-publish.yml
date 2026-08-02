@@ -32,13 +32,13 @@ jobs:
             --build-arg VITE_SESSION_WARNING_SECONDS="${{ vars.VITE_SESSION_WARNING_SECONDS }}" \
             --build-arg VITE_SWITCH_PORTAL_URL="${{ vars.VITE_SWITCH_PORTAL_URL }}" \
             --build-arg VITE_ENABLE_P2P_IDEMPOTENCY="${{ vars.VITE_ENABLE_P2P_IDEMPOTENCY }}" \
-            -t andrescarrillo2001/banquito-core-bancaweb-fronend:prod \
-            -t andrescarrillo2001/banquito-core-bancaweb-fronend:prod .
+            -t andrescarrillo2001/banquito-core-web-fronend-p3:latest \
+            -t andrescarrillo2001/banquito-core-web-fronend-p3:latest .
 
       - name: Push image
         run: |
-          docker push andrescarrillo2001/banquito-core-bancaweb-fronend:prod
-          docker push andrescarrillo2001/banquito-core-bancaweb-fronend:prod
+          docker push andrescarrillo2001/banquito-core-web-fronend-p3:latest
+          docker push andrescarrillo2001/banquito-core-web-fronend-p3:latest
 
       - name: Trigger Infra Deploy
         run: |
