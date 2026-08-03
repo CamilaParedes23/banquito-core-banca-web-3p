@@ -1,6 +1,6 @@
 services:
   core-banca-web:
-    image: andrescarrillo2001/banquito-core-bancaweb-fronend:latest
+    image: andrescarrillo2001/banquito-core-web-fronend-p3:latest
     container_name: banquito-core-bancaweb-frontend
     restart: unless-stopped
     ports:

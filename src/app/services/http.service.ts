@@ -72,7 +72,6 @@ export const httpService = {
     const requestHeaders = new Headers(headers);
     requestHeaders.set('Accept', 'application/json');
     requestHeaders.set('X-Correlation-Id', correlationId);
-    if (env.apiKey) requestHeaders.set('x-api-key', env.apiKey);
 
     if (body !== undefined) requestHeaders.set('Content-Type', 'application/json');
     if (token) requestHeaders.set('Authorization', `Bearer ${token}`);

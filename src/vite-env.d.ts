@@ -2,7 +2,6 @@
 
 interface ImportMetaEnv {
   readonly VITE_API_BASE_URL?: string;
-  readonly VITE_API_KEY?: string;
   readonly VITE_REQUEST_TIMEOUT_MS?: string;
   readonly VITE_SESSION_WARNING_SECONDS?: string;
   readonly VITE_SWITCH_PORTAL_URL?: string;

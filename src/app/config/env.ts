@@ -6,9 +6,8 @@ const asBoolean = (value: string | undefined, fallback = false): boolean => {
 
 export const env = {
   apiBaseUrl: normalizeBaseUrl(
-    import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api/v1',
+    import.meta.env.VITE_API_BASE_URL || '/api/v1',
   ),
-  apiKey: (import.meta.env.VITE_API_KEY || '').trim(),
   requestTimeoutMs: Number(import.meta.env.VITE_REQUEST_TIMEOUT_MS || 20000),
   sessionWarningSeconds: Number(import.meta.env.VITE_SESSION_WARNING_SECONDS || 120),
   switchPortalUrl: (import.meta.env.VITE_SWITCH_PORTAL_URL || '').trim(),
