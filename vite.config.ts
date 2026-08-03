@@ -30,6 +30,15 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  server: {
+    proxy: {
+      '/api/v1': {
+        target: 'https://banquito-gateway-42qi1h7a.uc.gateway.dev',
+        changeOrigin: true,
+        secure: true,
+      },
+    },
+  },
 
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
